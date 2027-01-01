@@ -1,0 +1,31 @@
+# Node
+node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Python / Flask
+__pycache__/
+instance/
+*.pyc
+venv/
+.venv/
+
+# Large raster files (hosted via GitHub Releases; run server/model/download_landcover.py)
+*.tif
+*.tiff
+
+# System & debug files
+.DS_Store
+*.log
+model/out.txt
+
+# Service Accounts & Private Keys
+gee-service-account.json
+*-service-account.json
+service-account*.json
+*.pem
+*.key
+*.crt

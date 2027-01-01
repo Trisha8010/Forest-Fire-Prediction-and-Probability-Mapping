@@ -1,0 +1,42 @@
+# Node
+node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+fireguard-ai/.env
+fireguard-ai/.env.*
+
+# Python / Flask
+__pycache__/
+instance/
+*.pyc
+venv/
+.venv/
+
+# React build
+build/
+dist/
+
+# System & debug files
+.DS_Store
+*.log
+server/model/out.txt
+
+# Service Accounts & Private Keys
+gee-service-account.json
+*-service-account.json
+service-account*.json
+server/model/gee-service-account.json
+*.pem
+*.key
+*.crt
+
+# Large raster file (hosted via GitHub Releases; run server/model/download_landcover.py)
+*.tif
+*.tiff
+server/model/landcover.tif
